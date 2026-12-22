@@ -63,3 +63,4 @@ Contributions are welcome! Please [check out](CONTRIBUTING.md) our guidelines.
 - [Lunasea](https://www.lunasea.app/) - A very nice cross platform mobile application for managing and using Sonarr, Radarr, Lidarr and various download managers on your mobile device.
 - [nzb360](https://play.google.com/store/apps/details?id=com.kevinforeman.nzb360) - A nice Android app that provides a nice way to manage various download clients along with Sonarr and Radarr on your Android device.
 - [Infuse](https://firecore.com/infuse) - An incredibly powerful and very nice to use video player for Apple devices (iOS, iPadOS, tvOS etc) which supports Plex, Emby and Jellyfin.
+- [Glimshelf](https://glimshelf.com/compatibility) - Read comics from Komga or Kavita on iPhone and iPad, download issues for offline reading, and sync your place when you reconnect.
