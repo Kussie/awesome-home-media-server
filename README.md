@@ -44,6 +44,7 @@ Contributions are welcome! Please [check out](CONTRIBUTING.md) our guidelines.
 - [MovieMatch](https://github.com/LukeChannings/moviematch) - A neat little web based application that lets you and other parties decide on what to watch together based on a Tinder like experience (swiping left or right).
 - [Deleterr](https://github.com/rfsbraz/deleterr) - Automated media cleanup tool that removes watched and stale content from Plex, Sonarr, and Radarr based on configurable rules.
 - [Plex Auto Collections](https://github.com/mza921/Plex-Auto-Collections) - Plex Auto Collections is a Python 3 script that works off a configuration file to create and update Plex collections automatically.
+- [StreamBridge for Plex](https://streambridgeforplex.com/) - A macOS app that turns Stremio catalogs and your Plex Watchlist into native Plex libraries streamed directly from your debrid account, with no Zurg, rclone or Docker. Free version with no time limit; optional one-time Pro license.
 
 ## Finding Media
 
