@@ -44,6 +44,7 @@ Contributions are welcome! Please [check out](CONTRIBUTING.md) our guidelines.
 - [MovieMatch](https://github.com/LukeChannings/moviematch) - A neat little web based application that lets you and other parties decide on what to watch together based on a Tinder like experience (swiping left or right).
 - [Deleterr](https://github.com/rfsbraz/deleterr) - Automated media cleanup tool that removes watched and stale content from Plex, Sonarr, and Radarr based on configurable rules.
 - [Plex Auto Collections](https://github.com/mza921/Plex-Auto-Collections) - Plex Auto Collections is a Python 3 script that works off a configuration file to create and update Plex collections automatically.
+- [CleanCut for Mac](https://builtuseful.com/) - A Mac app that listens to the videos in a folder Plex reads and mutes the swear words, keeping the original sound so any mute can be undone. It can also write English subtitles (paid, 3 videos free).
 
 ## Finding Media
 
