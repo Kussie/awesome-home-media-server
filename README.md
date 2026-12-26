@@ -44,6 +44,7 @@ Contributions are welcome! Please [check out](CONTRIBUTING.md) our guidelines.
 - [MovieMatch](https://github.com/LukeChannings/moviematch) - A neat little web based application that lets you and other parties decide on what to watch together based on a Tinder like experience (swiping left or right).
 - [Deleterr](https://github.com/rfsbraz/deleterr) - Automated media cleanup tool that removes watched and stale content from Plex, Sonarr, and Radarr based on configurable rules.
 - [Plex Auto Collections](https://github.com/mza921/Plex-Auto-Collections) - Plex Auto Collections is a Python 3 script that works off a configuration file to create and update Plex collections automatically.
+- [OrgoMedia](https://orgomedia.ai) - Mac and Windows app that makes the *arr stack simple: every Household member requests movies and shows into Radarr and Sonarr from an iPhone or Android app, from anywhere, with TRaSH Guides built in. Renaming for Plex and Jellyfin is free and unlimited. Freemium and closed source; phone requests need a paid plan.
 
 ## Finding Media
 
