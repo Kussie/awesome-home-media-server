@@ -53,6 +53,7 @@ Contributions are welcome! Please [check out](CONTRIBUTING.md) our guidelines.
 - [Lidarr](https://lidarr.audio/) - Like Sonarr and Radarr but tailored specifically to music.
 - [Mylar3](https://github.com/mylar3/mylar3) - A recent fork of the Mylar project, a little rough around the edges but an excellent automated source for comic books when configured correctly.
 - [Bazarr](https://www.bazarr.media/) - Another app in the *arr suite of products Bazarr allows for an automated method to obtain subtitles for your personal media collection.
+- [Bazarr+](https://github.com/LavX/bazarr) - Self-hosted subtitle search, synchronization and translation for media libraries, with or without an *arr stack.
 
 ## TV Trackers
 
