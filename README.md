@@ -65,3 +65,4 @@ Contributions are welcome! Please [check out](CONTRIBUTING.md) our guidelines.
 - [nzb360](https://play.google.com/store/apps/details?id=com.kevinforeman.nzb360) - A nice Android app that provides a nice way to manage various download clients along with Sonarr and Radarr on your Android device.
 - [Infuse](https://firecore.com/infuse) - An incredibly powerful and very nice to use video player for Apple devices (iOS, iPadOS, tvOS etc) which supports Plex, Emby and Jellyfin.
 - [Glimshelf](https://glimshelf.com/compatibility) - Read comics from Komga or Kavita on iPhone and iPad, download issues for offline reading, and sync your place when you reconnect.
+- [TellyDock](https://tellydock.com/) - A video player for Android TV, Google TV, Fire TV, Android and Windows which plays from your own Plex, Jellyfin or Emby server and your own playlists, with a TV guide. Free for one source (not open source).
